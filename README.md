@@ -12,8 +12,10 @@
 **here is some bold text**
 *here is some italic text*
 
-![tuebingen](https://t3.ftcdn.net/jpg/05/26/34/38/360_F_526343815_FRE6Ylmv2F5tRoZOOBl3r2SvXio4tLmm.jpg)
+![Tübingen](https://t3.ftcdn.net/jpg/05/26/34/38/360_F_526343815_FRE6Ylmv2F5tRoZOOBl3r2SvXio4tLmm.jpg)
 
 #Example Information
 
-Find example information [here](aboutme.md) 
+Find example information [here](aboutme.md)
+
+here is a sentence with some typos to test spell-checker 
