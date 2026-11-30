@@ -16,4 +16,6 @@
 
 #Example Information
 
-Find example information [here](aboutme.md) 
+Find example information [here](aboutme.md)
+
+here is s snetence wiht some typso to test spell-chekcer 
