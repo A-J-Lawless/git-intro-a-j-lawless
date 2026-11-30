@@ -17,5 +17,3 @@
 #Example Information
 
 Find example information [here](aboutme.md) 
-
-
